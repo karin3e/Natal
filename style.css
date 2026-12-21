@@ -1,0 +1,51 @@
+*{box-sizing:border-box}
+:root{--wine:#4b101b;--red:#a92d3b;--gold:#e8c887;--cream:#fff8ee;--ink:#35151b}
+body{margin:0;min-height:100vh;color:var(--cream);font-family:"DM Sans",sans-serif;background:radial-gradient(ellipse at 50% 0%,#85303b 0%,#581823 42%,#280d16 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:34px 34px}
+.snow{position:fixed;inset:-20px 0 0;pointer-events:none;z-index:2;background-image:radial-gradient(3px 3px at 30px 40px,#fff9 99%,transparent),radial-gradient(2px 2px at 110px 130px,#fff8 99%,transparent),radial-gradient(2px 2px at 190px 70px,#fff9 99%,transparent);background-size:220px 210px;animation:snow 13s linear infinite}
+@keyframes snow{to{transform:translateY(210px)}}
+.page{width:min(760px,100%);margin:auto;padding:30px 22px 24px;position:relative;z-index:1;text-align:center}
+.topline{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#f0d9b2;display:flex;justify-content:center;gap:13px;align-items:center}
+.topline span{color:#e7bd76;font-size:15px}
+.intro{min-height:74vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:36px 0}
+.tiny-star{font-size:35px;color:var(--gold);margin-bottom:20px}
+.eyebrow{font-size:10px;letter-spacing:3px;font-weight:700;color:#e7c994}
+h1,h2{font-family:"Playfair Display",serif;font-weight:600;line-height:1.12;margin:16px 0;color:#fff8ed}
+h1{font-size:clamp(38px,8vw,65px)}h1 em{color:#f1c987;font-style:normal}
+h2{font-size:clamp(30px,6vw,45px)}
+.subtitle{max-width:480px;line-height:1.75;color:#f3e1d5;font-size:14px;margin:10px auto 28px}
+.open-btn,.again-btn{border:1px solid #f0d29b;background:linear-gradient(135deg,#d7a85e,#f0d49e);color:#48121d;padding:15px 25px;border-radius:999px;font:700 13px "DM Sans";letter-spacing:.3px;box-shadow:0 8px 30px #16050b55;cursor:pointer;transition:.2s}
+.open-btn:hover,.again-btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.open-btn span{font-size:18px;margin-left:8px}.hint{font-size:10px;color:#e8c9bd99;letter-spacing:1px;margin-top:16px}
+.reveal{padding:58px 0 20px}.hidden{display:none!important}
+.gift-stage{height:310px;max-width:390px;margin:0 auto;position:relative;display:flex;align-items:flex-end;justify-content:center;perspective:800px;isolation:isolate}
+.glow{position:absolute;width:240px;height:130px;bottom:12px;background:#e9b45c44;filter:blur(45px);border-radius:50%}
+.gift{position:absolute;bottom:0;left:50%;margin-left:-90px;width:180px;height:145px;cursor:pointer;z-index:4;transform:translateY(0);transition:transform .5s} 
+.gift-photo{position:absolute;z-index:2;bottom:38px;left:50%;width:auto;height:0;max-height:255px;max-width:min(74vw,250px);object-fit:contain;opacity:0;transform:translate(-50%,100px) scale(.55);transform-origin:bottom center;filter:drop-shadow(0 12px 18px #16050b66);transition:height .1s,opacity .45s ease,transform 1s cubic-bezier(.18,.8,.2,1)}
+.gift-stage.opened .gift-photo{height:auto;opacity:1;transform:translate(-50%,-12px) scale(1)}
+.gift-stage.opened .gift{z-index:3;transform:translateY(45px) scale(.92)}
+.gift-stage.opened .gift-lid{transform:translate(-65px,-95px) rotate(-25deg);opacity:.94}
+.gift-box{position:absolute;bottom:0;width:180px;height:112px;border-radius:5px 5px 12px 12px;background:linear-gradient(100deg,#941d30,#c33a48 48%,#851426);box-shadow:0 18px 35px #16050b66;border:1px solid #e5a85d}
+.gift-box:before{content:"";position:absolute;left:76px;top:0;width:26px;height:100%;background:linear-gradient(90deg,#e3b96b,#ffe1a1,#b87935)}
+.gift-lid{position:absolute;z-index:4;top:19px;left:-10px;width:200px;height:40px;border-radius:5px;background:linear-gradient(#d64c57,#9b1d30);border:1px solid #f1c17c;box-shadow:0 5px 9px #31071166;transform-origin:12% 100%;transition:transform .85s cubic-bezier(.2,.8,.2,1),opacity .7s}
+.gift-lid:after{content:"";position:absolute;left:86px;top:0;width:26px;height:100%;background:linear-gradient(90deg,#d5a75e,#ffe1a1,#bd843d)}
+.bow{position:absolute;left:80px;top:-28px;color:#ffe0a0;font-size:39px;text-shadow:0 2px 4px #6d1722}
+.gift-ribbon{position:absolute;z-index:3;bottom:0;left:77px;width:26px;height:112px;background:linear-gradient(90deg,#c08a45,#ffe2a0,#b87935);pointer-events:none}
+.heart{position:absolute;left:78px;top:40px;color:#ffdfaa;font-size:28px}
+.gift.open .gift-lid{transform:translate(-65px,-95px) rotate(-25deg);opacity:.94}
+.gift.open{transform:translateY(8px)}
+.gift-stage.opened{height:390px;align-items:flex-end;padding-top:0}
+.gift-stage.opened .gift{pointer-events:none}
+.letter{position:relative;bottom:auto;width:min(340px,calc(100vw - 56px));max-height:0;margin:12px auto 0;overflow:hidden;opacity:0;transform:translateY(24px);transition:max-height .8s ease,opacity .65s ease,transform .8s ease}
+.letter.visible{max-height:1200px;overflow:visible;opacity:1;transform:translateY(0);z-index:5}
+.letter-inner{background:#fff8ed;color:var(--ink);border:1px solid #e9c98d;border-radius:13px;padding:25px 23px;text-align:left;box-shadow:0 18px 55px #16050b88;line-height:1.7;font-size:13px}
+.letter-inner p{margin:12px 0}.letter-inner strong{color:#9d2638}.letter-heart{display:block;text-align:center;color:#b52c40;font-size:24px}.letter-label{text-align:center;font-size:9px;letter-spacing:2px;color:#9c6b52;font-weight:700}
+.letter-inner h3{text-align:center;font:700 29px "Playfair Display";color:#922638;margin:8px 0 15px}
+.sign{text-align:right;margin-top:22px!important}
+.tap-hint{font-size:12px;color:#f0d5bd;margin:12px 0 25px;animation:pulse 1.7s infinite}
+@keyframes pulse{50%{opacity:.55}}
+.photo-caption,.photo-footer{font-family:"Playfair Display",serif;color:#f4d8aa;font-size:18px;line-height:1.5;margin:18px auto 10px}
+.photo-footer{font-size:21px;margin:8px auto 22px}
+.again-btn{margin:24px auto 8px}
+footer{font-size:10px;letter-spacing:1px;color:#e8c9bd99;padding:25px 0 5px}footer span{color:#e9b7a0;margin-left:5px}
+@media(max-width:480px){.page{padding:24px 17px 18px}.intro{min-height:76vh}.reveal{padding-top:45px}.gift-stage{height:270px}.gift-stage.opened{height:340px}.gift-photo{max-height:220px;max-width:min(76vw,215px)}.letter-inner{padding:21px 18px;font-size:12.5px}.photo-caption{font-size:16px}}

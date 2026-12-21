@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4b101b">
+  <title>Um presente para você ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <main class="page">
+    <div class="topline"><span>✦</span> uma pequena surpresa de natal <span>✦</span></div>
+    <section class="intro" id="intro">
+      <div class="tiny-star">✧</div>
+      <p class="eyebrow">PARA A MINHA PESSOA FAVORITA</p>
+      <h1>Tem algo que eu<br><em>preciso te dizer...</em></h1>
+      <p class="subtitle">Preparei esse presentinho com carinho. Mas, antes de abrir, quero que saiba que cada palavra aqui é de coração.</p>
+      <button class="open-btn" id="startBtn">Abrir meu presente <span>♡</span></button>
+      <p class="hint">toque no botão para continuar</p>
+    </section>
+
+    <section class="reveal hidden" id="reveal" aria-live="polite">
+      <p class="eyebrow">UM PRESENTE COM TODO MEU CARINHO</p>
+      <h2>Se eu pudesse escolher<br>um presente...</h2>
+      <p class="subtitle">Eu escolheria você. Todas as vezes. ❤️</p>
+
+      <div class="gift-stage" id="giftStage">
+        <div class="glow"></div>
+        <img class="gift-photo" id="giftPhoto" src="assets/presente-natal.jpg"
+             alt="Surpresa de Natal: uma pessoa segurando um presente vermelho">
+        <div class="gift" id="gift" aria-label="Caixa de presente se abrindo">
+          <div class="gift-lid"><span class="bow">✧</span></div>
+          <div class="gift-box"><span class="heart">♡</span></div>
+          <div class="gift-ribbon"></div>
+        </div>
+      </div>
+
+      <p class="tap-hint" id="tapHint">Aperte a caixa para abrir 🎁</p>
+      <div class="letter hidden" id="letter">
+        <div class="letter-inner">
+          <span class="letter-heart">♥</span>
+          <p class="letter-label">UMA CARTA PRA VOCÊ</p>
+          <h3>Me desculpa.</h3>
+          <p>Eu quero te pedir desculpas de verdade. Sei que posso errar, falar ou agir de um jeito que te machuque, e não quero tratar isso como se fosse pouca coisa. Seus sentimentos importam para mim, e eu reconheço que preciso ter mais cuidado com eles.</p>
+          <p>Não estou te pedindo para esquecer o que aconteceu, nem esperando que algumas palavras resolvam tudo. Só quero que você saiba que sinto muito e que quero demonstrar, com atitudes, que posso aprender com meus erros e fazer melhor.</p>
+          <p>Você é muito especial para mim. E, neste Natal, eu percebi que o maior presente que eu poderia ter ganhado não caberia em uma caixa, não teria laço e nem ficaria debaixo de uma árvore: <strong>foi ter você na minha vida.</strong></p>
+          <p>Obrigado por ser você, por cada carinho, cada sorriso e por fazer parte dos meus dias. Eu gosto muito de você e espero que a gente consiga cuidar do que temos com mais amor, respeito e compreensão.</p>
+          <p class="sign">Com todo meu carinho,<br><strong>de quem tem muita sorte por ter você. ❤️</strong></p>
+        </div>
+      </div>
+      <div class="photo-caption hidden" id="photoCaption">E se existe um presente que eu agradeço por ter recebido, é você. ❤️</div>
+      <div class="photo-footer hidden" id="photoFooter">Feliz Natal, meu amor. ✨</div>
+      <button class="again-btn hidden" id="againBtn">Ler novamente ♡</button>
+    </section>
+    <footer>feito com carinho, especialmente para você <span>♥</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+SITE DE PEDIDO DE DESCULPAS - NATAL
+
+Como usar:
+1. Extraia o ZIP.
+2. Abra a pasta pedido_natalino.
+3. Abra index.html no navegador.
+
+Arquivos:
+- index.html: estrutura e textos.
+- style.css: visual natalino e animações.
+- script.js: interação da caixa de presente.
+- assets/presente-natal.jpg: sua imagem.
+
+O site funciona sem instalação. A fonte decorativa pode precisar de internet para carregar.
+Você pode editar a carta diretamente no index.html.
